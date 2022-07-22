@@ -3,8 +3,7 @@
 
 <details>
   <summary>
-
-    ### [Form Types](https://github.com/Valiant-Bedrock/libforms/wiki/Form-Types)
+    <h3><a href="https://github.com/Valiant-Bedrock/libforms/wiki/Form-Types">Form Types</a></h3>
   </summary>
 
   #### [Simple Form](https://github.com/Valiant-Bedrock/libforms/wiki/Simple-Form)
