@@ -1,9 +1,5 @@
 # Overview
 <section>
-
-### [How To Use](https://github.com/Valiant-Bedrock/libforms/How-to-use%3F)
-</section>
-<section>
 <details>
   <summary>
     <h3><a href="https://github.com/Valiant-Bedrock/libforms/wiki/Form-Types">Form Types</a></h3>
