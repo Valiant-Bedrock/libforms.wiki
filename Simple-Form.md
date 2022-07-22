@@ -24,8 +24,9 @@ new SimpleForm(
 )
 ```
 ## Result
-<img src=".github/images/simple_form.png" alt="Simple Form Rendered" width="450">
+
+<img src="https://github.com/Valiant-Bedrock/libforms/tree/master/.github/images/simple_form.png" alt="Simple Form Rendered" width="450">
 
 
 ## Output (If the player clicks the first button)
-<img src=".github/images/simple_form_output.png" alt="Simple Form Output" width="450">
+<img src="https://github.com/Valiant-Bedrock/libforms/tree/master/.github/images/simple_form_output.png" alt="Simple Form Output" width="450">
