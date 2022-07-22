@@ -3,6 +3,7 @@
 
 <details>
   <summary>
+
     ### [Form Types](https://github.com/Valiant-Bedrock/libforms/wiki/Form-Types)
   </summary>
 
