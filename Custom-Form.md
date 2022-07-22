@@ -48,8 +48,8 @@ new CustomForm(
 ```
 
 ## Result
-<img src=".github/images/custom_form_1.png" alt="Custom Form Rendered (1)" width="450">
-<img src=".github/images/custom_form_2.png" alt="Custom Form Rendered (1)" width="450">
+<img src="https://github.com/Valiant-Bedrock/libforms/raw/master/.github/images/custom_form_1.png" alt="Custom Form Rendered (1)" width="450"/>
+<img src="https://github.com/Valiant-Bedrock/libforms/raw/master/.github/images/custom_form_2.png" alt="Custom Form Rendered (1)" width="450"/>
 
 ## Output (With modified data)
-<img src=".github/images/custom_form_output.png" alt="Custom Form Output" width="450">
+<img src="https://github.com/Valiant-Bedrock/libforms/raw/master/.github/images/custom_form_output.png" alt="Custom Form Output" width="450"/>
