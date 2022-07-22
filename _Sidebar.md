@@ -2,11 +2,13 @@
 ### [How To Use](https://github.com/Valiant-Bedrock/libforms/How-to-use%3F)
 
 <details>
-  <summary><h3>Form Types</h3></summary>
+  <summary>
+    ### [Form Types](https://github.com/Valiant-Bedrock/libforms/wiki/Form-Types)
+  </summary>
 
-  ### [Simple Form](https://github.com/Valiant-Bedrock/libforms/wiki/Simple-Form)
-  ### [Custom Form](https://github.com/Valiant-Bedrock/libforms/wiki/Custom-Form)
-  ### [Modal Form](https://github.com/Valiant-Bedrock/libforms/wiki/Modal-Form)
+  #### [Simple Form](https://github.com/Valiant-Bedrock/libforms/wiki/Simple-Form)
+  #### [Custom Form](https://github.com/Valiant-Bedrock/libforms/wiki/Custom-Form)
+  #### [Modal Form](https://github.com/Valiant-Bedrock/libforms/wiki/Modal-Form)
 </details>
 
 
