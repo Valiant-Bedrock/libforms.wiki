@@ -4,7 +4,7 @@ One major difference between the two is that the `ModalForm` is laid out in a wa
 string of text as the main content of the form. This is useful for forms that want to ensure a user's selection (Yes/No, Submit/Cancel, etc.)
 Here is a small example of how this could be implemented and its result:
 
-## Code snippet:
+## Code snippet
 ```php
 new ModalForm(
     title: "Modal Form",
