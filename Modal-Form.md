@@ -11,18 +11,18 @@ new ModalForm(
     content: "This is a modal form's content.",
     primaryButton: new Button(
         text: "Primary button",
-        onClick: function(Player $player): void { $player->sendMessage("Primary button clicked! "); }
+        onClick: function(Player $player): void { $player->sendMessage("Primary button clicked!"); }
     ),
     secondaryButton: new Button(
         text: "Secondary button",
-        onClick: function(Player $player): void { $player->sendMessage("Secondary button clicked! "); }
+        onClick: function(Player $player): void { $player->sendMessage("Secondary button clicked!"); }
     ),
     onClose: function(Player $player): void { $player->sendMessage("Modal form was closed!"); }
 ),
 ```
 
 ## Result
-<img src=".github/images/modal_form.png" alt="Modal Form Rendered" width="450">
+<img src="https://github.com/Valiant-Bedrock/libforms/raw/master/.github/images/modal_form.png" alt="Modal Form Rendered" width="450"/>
 
 ## Output (If the player clicks the secondary button)
-<img src=".github/images/modal_form_output.png" alt="Modal Form Output" width="450">
+<img src="https://github.com/Valiant-Bedrock/libforms/raw/master/.github/images/modal_form_output.png" alt="Modal Form Output" width="450"/>
