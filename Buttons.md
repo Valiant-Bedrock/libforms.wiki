@@ -6,7 +6,9 @@ The callback function looks like this: `function(Player $player): void {}`.
 A simple button looks like this:
 ```php
 new Button(
+    // This is the text visible to the client
     text: "Example button",
+    // This is the closure to run when the associated button is clicked by a user
     onClick: function(Player $sender): void { $sender->sendMessage("Secondary button clicked! "); }
 )
 ```
