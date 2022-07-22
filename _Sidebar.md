@@ -3,6 +3,7 @@
 
 <details>
   <summary><h3>Form Types</h3></summary>
+
   #### [Simple Form](https://github.com/Valiant-Bedrock/libforms/wiki/Simple-Form)
   #### [Simple Form](https://github.com/Valiant-Bedrock/libforms/wiki/Custom-Form)
   #### [Simple Form](https://github.com/Valiant-Bedrock/libforms/wiki/Modal-Form)
