@@ -1,7 +1,7 @@
 # Basic Example
 
 ```php
-assert($player instanceof \pocketmine\Player);
+assert($player instanceof \pocketmine\player\Player);
 
 // Create form
 $form = new \libforms\CustomForm(
