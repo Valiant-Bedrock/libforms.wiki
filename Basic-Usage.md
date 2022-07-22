@@ -3,7 +3,9 @@
 ## Overview
 The entire use case of this library revolves around one thing: forms.
 
-In Minecraft: Bedrock Edition, there are three supported form types: simple forms, custom forms, and modal forms. More information about these forms can be found below.
+In Minecraft: Bedrock Edition, there are three supported form types: simple forms, custom forms, and modal forms.
+
+More information about these forms can be found below.
 
 ### Simple Forms
 This type consists of only buttons and text. Elements can *not* be used in this form.
